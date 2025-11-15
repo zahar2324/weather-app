@@ -1,0 +1,147 @@
+.card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: white;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.card__cityName {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.card__refreshBtn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card__refreshBtn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+.card__refreshBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.card__weatherInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.card__temperature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card__tempValue {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.card__icon {
+  width: 64px;
+  height: 64px;
+}
+
+.card__details {
+  flex: 1;
+}
+
+.card__description {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  text-transform: capitalize;
+  opacity: 0.9;
+}
+
+.card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.card__loading {
+  text-align: center;
+  padding: 40px 0;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 16px;
+    min-height: 150px;
+  }
+
+  .card__cityName {
+    font-size: 20px;
+  }
+
+  .card__refreshBtn {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .card__weatherInfo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .card__tempValue {
+    font-size: 36px;
+  }
+
+  .card__icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .card__details {
+    width: 100%;
+  }
+
+  .card__description {
+    font-size: 14px;
+  }
+
+  .card__meta {
+    font-size: 12px;
+  }
+}
