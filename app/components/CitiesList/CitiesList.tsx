@@ -2,8 +2,8 @@
 
 import { useSelector } from 'react-redux';
 import { RootState } from '@/store';
-import CityCard from '../CityCard';
-import AddCityForm from '../AddCityForm';
+import CityCard from '../CityCard/CityCard';
+import AddCityForm from '../AddCityForm/AddCityForm';
 import styles from './CitiesList.module.scss';
 
 export default function CitiesList() {
